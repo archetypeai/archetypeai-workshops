@@ -10,5 +10,7 @@ venv/
 __pycache__/
 # keys never belong in the repo
 .env
+# sample data the state monitoring notebook downloads
+drilling_volve_f14*.csv
 # sample data the anomaly discovery notebook downloads
 tep/

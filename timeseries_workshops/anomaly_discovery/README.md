@@ -43,3 +43,13 @@ The sample data (the [Tennessee Eastman process](https://doi.org/10.7910/DVN/6C3
 - One live query takes about a second, and a batch session scores a whole file in about a minute.
 - A running agent holds a machine on the platform, and those are shared. The notebook takes one only while a cell of Lab 4 is asking the agent, and waits its turn when none is free. Run the last cell (section 8) when you are done.
 - Keep your key out of the notebook before sharing it: the setup cell's placeholder is empty on purpose.
+
+## Rebuilding the solution notebooks
+
+The two solution notebooks are generated from the participant notebook, so do not edit them by hand. After changing the participant notebook, run this from the repository root, in the environment described under **Locally** above and with your key exported as `ATAI_API_KEY`:
+
+```
+python tools/build_timeseries_solutions.py anomaly_discovery --execute
+```
+
+It fills in the five exercises from the solutions the script holds, then runs the result end to end on the platform: a fit, two deployments and about 40 queries, which takes eight minutes or more the first time, depending on how busy the platform is, and three to four once the fit exists. Without `--execute` it writes only the unexecuted solution notebook and makes no requests.
