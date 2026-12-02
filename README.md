@@ -7,7 +7,7 @@ Hands-on workshops for building with Newton, Archetype AI's physical world model
 | Workshop | What you build | Time | Open |
 |---|---|---|---|
 | [Vision](vision_workshop/) | From a video of a manual task to a PASS / FAIL inspection, an activity timeline, bounding boxes and a written shift note. | 90 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/archetypeai/archetypeai-workshops/blob/main/vision_workshop/newton_vision_workshop.ipynb) |
-| Time series | Coming soon | | |
+| [Time series: anomaly discovery](timeseries_workshops/anomaly_discovery/) | From recordings of a plant's normal operation to an Anomaly Discovery agent that scores new readings live, an alarm, and a table of which of 20 faults it catches and how soon. | 90 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/archetypeai/archetypeai-workshops/blob/main/timeseries_workshops/anomaly_discovery/anomaly_discovery_workshop.ipynb) |
 
 ## Before you start
 
@@ -23,7 +23,7 @@ Open the participant notebook in Colab: click its **Open in Colab** badge, or go
 
 ```
 vision_workshop/        the vision workshop: participant and solution notebooks
-timeseries_workshop/    the time-series workshop (in preparation)
+timeseries_workshops/   the time-series workshops, one folder each: participant and solution notebooks
 ```
 
 ## Learn more
@@ -34,4 +34,4 @@ timeseries_workshop/    the time-series workshop (in preparation)
 
 ## License
 
-Apache 2.0, see [LICENSE](LICENSE). The sample recordings used in the workshops were produced by Archetype AI for this purpose.
+Apache 2.0, see [LICENSE](LICENSE). The sample videos used in the vision workshop were produced by Archetype AI for this purpose. The plant data used in the anomaly discovery workshop is the [Tennessee Eastman process simulation data](https://doi.org/10.7910/DVN/6C3JR1) of Rieth, Amsel, Tran and Cook (2017), dedicated to the public domain.
